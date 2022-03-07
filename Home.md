@@ -9,4 +9,4 @@ As a part of our CS691 and CS692 projects, we are designing an application calle
 ### Deliverables
 1. Presentation - 1 
 * [Click here to watch presentation - 1 video](https://www.youtube.com/watch?v=M7DcXTKWGSI)
-* [Click here to see presentation - 1 pdf](Documents/Deliverables/Presentaion%201/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_1.pdf)
+* [Click here to see presentation - 1 pdf](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Presentation%201/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_1.pdf)
