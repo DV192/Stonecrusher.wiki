@@ -5,6 +5,11 @@
 ## Project Description
 As a part of our CS691 and CS692 projects, we are designing an application called Easify. Easify is an application that helps you manage scrum-based projects easily and effectively. The app will help users create their own projects and build backlogs for listing out requirements. Users can organize backlogs, schedule sprints, and keep track of their activities. This app also allows users to share projects with other users. They can also share images related to their work. Users can use the calendar functionality to plan their work. Users can communicate with each other using the chat feature.
 ## Team Members
+* Neeraj Kulkarni
+* Janvi Ramani
+* Anvai Patil
+* Dhruvil Shah
+* Varun Patel
 ## CS 691 Spring 2022 Deliverables
 ### Deliverables
 1. Presentation - 1 
