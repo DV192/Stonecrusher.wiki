@@ -14,9 +14,9 @@ As a part of our CS691 project, we are designing an application called Easify. E
 ### Deliverables
 1. Presentation - 1
 * [Click here to watch presentation - 1 video](https://www.youtube.com/watch?v=M7DcXTKWGSI)
-* [Click here to see presentation - 1 pdf](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Presentation%201/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_1.pdf)
+* [Click here to see presentation - 1 pdf](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%201/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_1.pdf)
 2. Presentation - 2
 * [Click here to watch presentation - 2 video](https://www.youtube.com/watch?v=4dpa4v7vbTs)
-* [Click here to see presentation - 2 pdf](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Presentation%202/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_2.pdf)
+* [Click here to see presentation - 2 pdf](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%202/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_2.pdf)
 3. Deliverable - 3
 * [Click here to see deliverable- 3 pdf](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%203/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_3.pdf)
