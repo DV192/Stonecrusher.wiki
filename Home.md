@@ -5,11 +5,73 @@
 ## Project Description
 As a part of our CS691 project, we are designing an application called Easify. Easify is an application that helps you manage scrum-based projects easily and effectively. The app will help users create their own projects and build backlogs for listing out requirements. Users can organize backlogs, schedule sprints, and keep track of their activities. This app also allows users to share projects with other users. They can also share images related to their work. Users can use the calendar functionality to plan their work. Users can communicate with each other using the chat feature.
 ## Team Members
-* Neeraj Kulkarni
-* Janvi Ramani
-* Anvai Patil
-* Dhruvil Shah
-* Varun Patel
+<table style="width: 100%; border: 1px solid">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Team%20Photos/Anvai_Patil.jpg" width="240"/>
+      <br>
+      Anvai Patil
+    </td>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Team%20Photos/Dhruvil_Hiren_Shah.JPG" width="240"/>
+      <br>
+      Dhruvil Shah
+    </td>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Team%20Photos/Janvi_Ramani.jpg" width="240"/>
+      <br>
+      Janvi Ramani
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Team%20Photos/Neeraj_Kulkarni.jpg" width="240"/>
+      <br>
+      Neeraj Kulkarni
+    </td>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Team%20Photos/Varun_Patel.jpg" width="235" />
+      <br>
+      Varun Patel
+    </td>
+  </tr>
+</table>
+
+***
+## Technologies Used
+<table style="width: 100%; border: 1px solid">
+  <tr>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/ReactJS.png" width="240"/>
+      <br>
+      React JS
+    </td>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/html_css_js.png" width="240"/>
+      <br>
+      HTML CSS JS
+    </td>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/Laravel.png" width="260"/>
+      <br>
+      Laravel
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/php.jpg" width="240"/>
+      <br>
+      PHP
+    </td>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/sqlite_db_logo_1.png" width="135"/>
+      <br>
+      SQLite DB Browser
+    </td>
+  </tr>
+</table>
+
+***
 ## Easify Application Artifacts
 ### Application Manuals
 #### User Manual
