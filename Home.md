@@ -74,8 +74,10 @@ As a part of our CS691 project, we are designing an application called Easify. E
 ***
 ## Easify Application Artifacts
 ### Application Manuals
+#### Installation Manual
+[Click here to see the Installation Manual as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Artifacts/Easify_Installation_Manual_Team_3_Stonecrusher.pdf)
 #### User Manual
-[Click here to see the User Manual as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Artifacts/Easify_User%20Manual_Team_3_Stonecrusher.pdf)
+[Click here to see the User Manual as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Artifacts/Easify_User_Manual_Team_3_Stonecrusher.pdf)
 ***
 ## CS 691 Spring 2022 Deliverables
 ### Deliverables
