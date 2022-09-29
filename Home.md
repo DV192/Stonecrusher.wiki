@@ -79,19 +79,25 @@ As a part of our CS691 project, we are designing an application called Easify. E
 #### User Manual
 [Click here to see the User Manual as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Artifacts/Easify_User_Manual_Team_3_Stonecrusher.pdf)
 ***
+## CS 692 Fall 2022 Deliverables
+### Presentations
+1. Deliverable - 5
+* [Click here to watch the Deliverable - 5 video](https://youtu.be/IC7SVip66tM)
+* [Click here to see the Deliverable - 5 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%205/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_5.pdf)
+[Click here to watch the Demo video of Deliverable - 5](https://youtu.be/8kUOPVyQzJE)
 ## CS 691 Spring 2022 Deliverables
-### Deliverables
-1. Presentation - 1
-* [Click here to watch the Presentation - 1 video](https://www.youtube.com/watch?v=M7DcXTKWGSI)
-* [Click here to see the Presentation - 1 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%201/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_1.pdf)
-2. Presentation - 2
-* [Click here to watch the Presentation - 2 video](https://www.youtube.com/watch?v=4dpa4v7vbTs)
-* [Click here to see the Presentation - 2 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%202/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_2.pdf)
+### Presentations
+1. Deliverable - 1
+* [Click here to watch the Deliverable - 1 video](https://www.youtube.com/watch?v=M7DcXTKWGSI)
+* [Click here to see the Deliverable - 1 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%201/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_1.pdf)
+2. Deliverable - 2
+* [Click here to watch the Deliverable - 2 video](https://www.youtube.com/watch?v=4dpa4v7vbTs)
+* [Click here to see the Deliverable - 2 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%202/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_2.pdf)
 3. Deliverable - 3 (Tech Paper)
-* [Click here to see the Deliverable- 3 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%203/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_3.pdf)
-4. Presentation - 4
-* [Click here to watch the Presentation - 4 video](https://www.youtube.com/watch?v=6zbD22Gy0Yo)
-* [Click here to see the Presentation - 4 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%204/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_4.pdf)
+* [Click here to see the Deliverable - 3 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%203/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_3.pdf)
+4. Deliverable - 4
+* [Click here to watch the Deliverable - 4 video](https://www.youtube.com/watch?v=6zbD22Gy0Yo)
+* [Click here to see the Deliverable - 4 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%204/CS691_Spring_2022_Team_3_Stonecrusher_Deliverable_4.pdf)
 
 ### Sprint
 1. [Sprint 1](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_1_Sprint_1.pdf)
