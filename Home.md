@@ -84,7 +84,10 @@ As a part of our CS691 project, we are designing an application called Easify. E
 1. Deliverable - 5
 * [Click here to watch the Deliverable - 5 video](https://youtu.be/IC7SVip66tM)
 * [Click here to see the Deliverable - 5 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%205/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_5.pdf)
-[Click here to watch the Demo video of Deliverable - 5](https://youtu.be/8kUOPVyQzJE)
+* [Click here to watch the Demo video of Deliverable - 5](https://youtu.be/8kUOPVyQzJE)
+### Sprint
+1. [Sprint 5](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_2_Sprint_5.pdf)
+***
 ## CS 691 Spring 2022 Deliverables
 ### Presentations
 1. Deliverable - 1
