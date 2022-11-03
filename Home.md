@@ -85,6 +85,10 @@ As a part of our CS691 project, we are designing an application called Easify. E
 * [Click here to watch the Deliverable - 5 video](https://youtu.be/IC7SVip66tM)
 * [Click here to see the Deliverable - 5 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%205/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_5.pdf)
 * [Click here to watch the Demo video of Deliverable - 5](https://youtu.be/8kUOPVyQzJE)
+2. Deliverable - 6
+* [Click here to watch the Deliverable - 6 video](https://youtu.be/ZMs3ZSmMO6Y)
+* [Click here to see the Deliverable - 6 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pdf) | [Click here to see the Deliverable - 6 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pptx)
+* [Click here to watch the Demo video of Deliverable - 6](https://youtu.be/m5kDzlKLsbE)
 ### Sprint
 1. [Sprint 5](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_2_Sprint_5.pdf)
 ***
