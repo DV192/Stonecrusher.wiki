@@ -64,9 +64,14 @@ As a part of our CS691 project, we are designing an application called Easify. E
       PHP
     </td>
     <td align="center">
-      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/sqlite_db_logo_1.png" width="135"/>
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/sqlite_db.png" width="135"/>
       <br>
       SQLite DB Browser
+    </td>
+    <td align="center">
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/amazon_s3.png" width="135"/>
+      <br>
+      Amazon S3
     </td>
   </tr>
 </table>
@@ -87,7 +92,7 @@ As a part of our CS691 project, we are designing an application called Easify. E
 * [Click here to watch the Demo video of Deliverable - 5](https://youtu.be/8kUOPVyQzJE)
 2. Deliverable - 6
 * [Click here to watch the Deliverable - 6 video](https://youtu.be/ZMs3ZSmMO6Y)
-* [Click here to see the Deliverable - 6 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pdf) | [Click here to see the Deliverable - 6 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pptx)
+* [Click here to see the Deliverable - 6 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pdf) | [Click here to donwload the Deliverable - 6 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pptx?view=raw)
 * [Click here to watch the Demo video of Deliverable - 6](https://youtu.be/m5kDzlKLsbE)
 ### Sprint
 1. [Sprint 5](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_2_Sprint_5.pdf)
