@@ -3,7 +3,7 @@
 
 ***
 ## Project Description
-As a part of our CS691 and CS692 project, we are designing an application called Easify. Easify is an application that helps you manage scrum-based projects easily and effectively. The app will help users create their own projects and build backlogs for listing out requirements. Users can organize backlogs, schedule sprints, and keep track of their activities. This app also allows users to share projects with other users. They can also share images related to their work. Users can use the calendar functionality to plan their work. Users can communicate with each other using the chat feature.
+As a part of our CS691 and CS692 projects, we are designing an application called Easify. Easify is an application that helps you manage scrum-based projects easily and effectively. The app will help users create their own projects and build backlogs for listing out requirements. Users can organize backlogs, schedule sprints, and keep track of their activities. This app also allows users to share projects with other users. They can also share images related to their work. Users can use the calendar functionality to plan their work. Users can communicate with each other using the chat feature.
 ## Team Members
 <table style="width: 100%; border: 1px solid">
   <tr>
@@ -92,11 +92,11 @@ As a part of our CS691 and CS692 project, we are designing an application called
 * [Click here to watch the Demo video of Deliverable - 5](https://youtu.be/8kUOPVyQzJE)
 2. Deliverable - 6
 * [Click here to watch the Deliverable - 6 video](https://youtu.be/ZMs3ZSmMO6Y)
-* [Click here to see the Deliverable - 6 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pdf) | [Click here to donwload the Deliverable - 6 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pptx?raw=true)
+* [Click here to see the Deliverable - 6 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pdf) | [Click here to download the Deliverable - 6 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_6.pptx?raw=true)
 * [Click here to watch the Demo video of Deliverable - 6](https://youtu.be/m5kDzlKLsbE)
 3. Deliverable - 7
 * [Click here to watch the Deliverable - 7 video](https://youtu.be/JsQ1YlIPhoU)
-* [Click here to see the Deliverable - 7 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pdf) | [Click here to donwload the Deliverable - 7 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pptx?raw=true)
+* [Click here to see the Deliverable - 7 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pdf) | [Click here to download the Deliverable - 7 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pptx?raw=true)
 * [Click here to watch the Demo video of Deliverable - 7](https://youtu.be/FXkKy4gU_bs)
 ### Sprint
 1. [Sprint 5](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_2_Sprint_5.pdf)
