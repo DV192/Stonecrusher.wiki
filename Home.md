@@ -96,7 +96,7 @@ As a part of our CS691 and CS692 project, we are designing an application called
 * [Click here to watch the Demo video of Deliverable - 6](https://youtu.be/m5kDzlKLsbE)
 3. Deliverable - 7
 * [Click here to watch the Deliverable - 7 video](https://youtu.be/ZMs3ZSmMO6Y)
-* [Click here to see the Deliverable - 7 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pdf) | [Click here to donwload the Deliverable - 7 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%206/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pptx?raw=true)
+* [Click here to see the Deliverable - 7 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pdf) | [Click here to donwload the Deliverable - 7 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pptx?raw=true)
 * [Click here to watch the Demo video of Deliverable - 7](https://youtu.be/FXkKy4gU_bs)
 ### Sprint
 1. [Sprint 5](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_2_Sprint_5.pdf)
