@@ -98,10 +98,14 @@ As a part of our CS691 and CS692 projects, we are designing an application calle
 * [Click here to watch the Deliverable - 7 video](https://youtu.be/JsQ1YlIPhoU)
 * [Click here to see the Deliverable - 7 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pdf) | [Click here to download the Deliverable - 7 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pptx?raw=true)
 * [Click here to watch the Demo video of Deliverable - 7](https://youtu.be/FXkKy4gU_bs)
-### Sprint
-1. [Sprint 5](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_2_Sprint_5.pdf)
-2. [Sprint 6](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_2_Sprint_6.pdf)
-3. [Sprint 7](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_2_Sprint_7.pdf)
+### Sprint Backlog and Results
+1. [Sprint 5 Backlog and Results](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_Team_3_Sprint_5_Sprint_Backlog_And_Results.pdf)
+2. [Sprint 6 Backlog and Results](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_Team_3_Sprint_6_Sprint_Backlog_And_Results.pdf)
+3. [Sprint 7 Backlog and Results](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_Team_3_Sprint_7_Sprint_Backlog_And_Results.pdf)
+### Sprint Metrics
+1. [Sprint 5 Burndown Chart, Velocity Chart and Completed/ Committed Ratio](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_Team_3_Sprint_5_Metrics.pdf)
+2. [Sprint 6 Burndown Chart, Velocity Chart and Completed/ Committed Ratio](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_Team_3_Sprint_6_Metrics.pdf)
+3. [Sprint 7 Burndown Chart, Velocity Chart and Completed/ Committed Ratio](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_Team_3_Sprint_7_Metrics.pdf)
 ***
 ## CS 691 Spring 2022 Deliverables
 ### Presentations
