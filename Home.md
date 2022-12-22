@@ -81,7 +81,7 @@ As a part of our CS691 and CS692 projects, we are designing an application calle
       Amazon S3
     </td>
     <td align="center">
-      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/AWS_Elastic_Beanstalk.png" width="135"/>
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/AWS_Elastic_Beanstalk.jpg" width="135"/>
       <br>
       AWS Elastic Beanstalk
     </td>
