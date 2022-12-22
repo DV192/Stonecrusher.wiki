@@ -140,9 +140,9 @@ As a part of our CS691 and CS692 projects, we are designing an application calle
 * [Click here to see the Deliverable - 7 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pdf) | [Click here to download the Deliverable - 7 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_7.pptx?raw=true)
 * [Click here to watch the Demo video of Deliverable - 7](https://youtu.be/FXkKy4gU_bs)
 4. Deliverable - 8
-* [Click here to watch the Deliverable - 8 video](https://youtu.be/JsQ1YlIPhoU)
-* [Click here to see the Deliverable - 8 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%208/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_8.pdf) | [Click here to download the Deliverable - 8 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%207/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_8.pptx?raw=true)
-* [Click here to watch the Demo video of Deliverable - 8](https://youtu.be/FXkKy4gU_bs)
+* [Click here to watch the Deliverable - 8 video](https://youtu.be/87hjHneOlA0)
+* [Click here to see the Deliverable - 8 as PDF](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%208/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_8.pdf) | [Click here to download the Deliverable - 8 as PPT](https://github.com/DV192/Stonecrusher/blob/main/Documents/Deliverables/Deliverable%208/CS692_Fall_2022_Team_3_Stonecrusher_Deliverable_8.pptx?raw=true)
+* [Click here to watch the Demo video of Deliverable - 8](https://youtu.be/bew9wTbHdXg)
 ### Sprint Backlog and Results
 1. [Sprint 5 Backlog and Results](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_Team_3_Sprint_5_Sprint_Backlog_And_Results.pdf)
 2. [Sprint 6 Backlog and Results](https://github.com/DV192/Stonecrusher/blob/main/Documents/Sprints/CS_Project_Team_3_Sprint_6_Sprint_Backlog_And_Results.pdf)
