@@ -64,29 +64,29 @@ As a part of our CS691 and CS692 projects, we are designing an application calle
       PHP
     </td>
     <td align="center">
-      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/SQLite.png" width="135"/>
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/SQLite.png" width="115"/>
       <br>
       SQLite DB Browser
     </td>
     <td align="center">
-      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/MySQL.png" width="150"/>
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/MySQL.png" width="180"/>
       <br>
       MySQL
     </td>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/Amazon_S3.png" width="240"/>
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/Amazon_S3.png" width="150"/>
       <br>
       Amazon S3
     </td>
     <td align="center">
-      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/AWS_Elastic_Beanstalk.jpg" width="135"/>
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/AWS_Elastic_Beanstalk.jpg" width="200"/>
       <br>
       AWS Elastic Beanstalk
     </td>
     <td align="center">
-      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/Amazon_RDS.png" width="150"/>
+      <img src="https://github.com/DV192/Stonecrusher/blob/main/Documents/Technology/Amazon_RDS.png" width="180"/>
       <br>
       Amazon RDS
     </td>
